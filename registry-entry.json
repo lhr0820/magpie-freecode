@@ -1,0 +1,11 @@
+{
+  "package": "magpie-freecode",
+  "name": "freecode.sh",
+  "providers": [
+    "freecode"
+  ],
+  "summary": {
+    "en": "Unofficial freecode.sh provider for Magpie with cookie sign-in, DeepSeek and Muse Ember models, persistent session reuse, concurrency control, usage display, and safe prompt compaction.",
+    "zh": "把免费的 freecode.sh 对话模型接入 Magpie：支持 Cookie 登录、DeepSeek 与 Muse Ember、持久化会话复用、额度显示、并发串行化和安全上下文压缩。"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "magpie-freecode",
+  "version": "0.3.0",
+  "description": "Unofficial freecode.sh provider plugin for Magpie: DeepSeek 4.1 Flash 12-14 and Muse Ember 1.1 through a browser session cookie.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "src",
+    "README.md",
+    "README_EN.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "registry-entry.json",
+    "test"
+  ],
+  "scripts": {
+    "test": "bun test/freecode.test.mjs",
+    "build": "bun build index.mjs --outfile dist/index.mjs --target bun --format esm",
+    "pack:check": "npm pack --dry-run"
+  },
+  "engines": {
+    "bun": ">=1.0.0",
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "freecode",
+    "freecode.sh",
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "auth",
+    "plugin",
+    "provider"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "homepage": "https://github.com/lhr0820/magpie-freecode#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lhr0820/magpie-freecode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lhr0820/magpie-freecode/issues"
+  },
+  "magpie": {
+    "name": "freecode.sh",
+    "icon": "https://freecode.sh/icon.svg",
+    "maxConcurrency": 1
+  }
+}
